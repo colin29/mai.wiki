@@ -1,7 +1,7 @@
 ##Mai##
 
-###Implementation Components###
--Container Class
--Common Noun
--Instance
+###Implementation Components###  
+-Container Class  
+-Common Noun  
+-Instance  
 -Relation
