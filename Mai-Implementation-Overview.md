@@ -10,5 +10,5 @@
 - Instance  
 - Relation
 - (tbd) Verb
-- (tbd) [interface] Entry
+- (tbd) _Entry_ (Interface for things that can be looked up by name: Common Nouns, Instances, Verbs)
 - (tbd) Fact
