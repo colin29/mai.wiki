@@ -1,6 +1,6 @@
-##Mai
+##Mai Implementation 
 
-####Implementation Components
+####Components
 - Container Class  
 - Common Noun  
 - Instance  
