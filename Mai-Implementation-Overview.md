@@ -10,5 +10,5 @@
 - Instance  
 - Relation
 - (tbd) Verb
-- (tbd) <<interface>> Entry
+- (tbd) [interface] Entry
 - (tbd) Fact
