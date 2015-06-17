@@ -9,6 +9,7 @@
 - Common Noun  
 - Instance  
 - Relation
+   Terminology: RelType, Relator
 - (tbd) Verb
 - (tbd) _Entry_ (Interface for things that can be looked up by name: Common Nouns, Instances, Verbs)
 - (tbd) Fact
