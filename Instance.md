@@ -2,7 +2,8 @@
 
 Fields:
 
-##### CNoun: //The title of the CNoun the Instance is an instance of. empty string "" means that instance is not based off a common noun, does not inherit Relations, and starts as a completely generic Instance. Meaning-wise, a generic Instance is a single "thing", to which we later add information to.
+##### CNoun: 
+//The title of the CNoun the Instance is an instance of. empty string "" means that instance is not based off a common noun, does not inherit Relations, and starts as a completely generic Instance. Meaning-wise, a generic Instance is a single "thing", to which we later add information to.
 
 ##### Difference between the IS_A relation CNoun represents and the IS_A relations contained in mRelations:
 
